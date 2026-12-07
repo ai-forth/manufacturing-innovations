@@ -22,6 +22,7 @@ The content reflects the controlled workflow and board records in the adjacent `
 - `index.html` — page structure and copy.
 - `assets/styles.css`, `assets/cartheur-theme.css`, and `assets/compendium.css` — responsive Cartheur-aligned visual system.
 - `assets/vol00-0001a-board.png`, `assets/ga144-test-system.png`, and `assets/ga144-power-control.png` — controlled-hardware visual references used on the page.
+- `assets/volatco-*.jpg` — real product photographs from the Volatco shop source repository, used in the hero and board atlas.
 - `assets/companion-vision.png` — product-world reference, explicitly labelled as separate from manufacturing evidence.
 - `assets/site.js` — small progressive enhancement for the footer year.
 - `favicon.svg` — circuit-board-inspired site icon.
