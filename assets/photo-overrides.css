@@ -25,6 +25,12 @@
   margin: .4rem 0 1rem 1.4rem;
 }
 
+.atlas-photo--schematic {
+  object-fit: contain;
+  background: #b9b9b7;
+  padding: .35rem;
+}
+
 @media (max-width: 900px) {
   .hero-board,
   .hero-board img { min-height: 340px; }

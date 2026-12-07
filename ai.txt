@@ -1,7 +1,7 @@
 Cartheur Manufacturing Compendium
 https://manufacturing-innovations.com/
 
-Current public state: an editorial account of Cartheur's controlled, traceable, and repairable hardware manufacturing practice.
+Current public state: an editorial account of Cartheur's controlled, traceable, and serviceable hardware manufacturing practice.
 
 The site covers a visual atlas of the VOL00/VOL01 board records, Exatron GA144 test-system evidence, release records, BOM and source-snapshot traceability, human readiness review, and immutable manufacturing packages. Product-world artwork is visibly labelled as vision material, not manufacturing evidence. It is not a live manufacturing console, ordering system, or statement that every named board is ready for manufacture.
 

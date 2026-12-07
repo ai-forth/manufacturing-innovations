@@ -8,8 +8,8 @@ The compendium presents the practices and material record behind Cartheur’s ha
 
 It covers:
 
-- A controlled, traceable, and repairable approach to hardware manufacturing.
-- A visual board atlas of the VOL00 and VOL01 records, including their distinct baseline, active-successor, repair, and intake states.
+- A controlled, traceable, and serviceable approach to hardware manufacturing.
+- A visual board atlas of the VOL00 and VOL01 records, including distinct baseline, active-successor, and intake states.
 - Exatron GA144 test-system and power-control diagrams retained as legacy test evidence.
 - The pathway from design evidence and approved parts through human review to immutable release packages.
 - The fabrication, assembly, provenance, and decision artefacts that travel with a build.

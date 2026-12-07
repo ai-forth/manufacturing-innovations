@@ -4,21 +4,21 @@
 
 ## Current state
 
-This website explains how Cartheur approaches controlled, traceable, and repairable hardware manufacturing. It is an editorial compendium, not a live manufacturing console, ordering system, or authoritative catalogue of approved releases.
+This website explains how Cartheur approaches controlled, traceable, and serviceable hardware manufacturing. It is an editorial compendium, not a live manufacturing console, ordering system, or authoritative catalogue of approved releases.
 
 ## Scope
 
 - Controlled fabrication and assembly packages, kept separate from live design work.
 - Traceability through approved BOM revisions, source snapshots, release manifests, and checksums.
-- Repairability through retained material, manufacturing, and technical decision records.
-- A visual board atlas: the VOL00-0001a historical integration baseline; the VOL00-01a active successor; the VOL00-01c repair record; and the VOL01-00a PowerStack baseline.
+- Serviceability through retained material, manufacturing, and technical decision records.
+- A visual board atlas: the VOL00-0001a historical integration baseline; the VOL00-01a active successor; and the VOL01-00a PowerStack baseline.
 - The Exatron GA144 test-system and power-control diagrams, retained as legacy test-board evidence.
 - Early artificial-animal model-family identifiers and product-world artwork, explicitly presented as vision rather than manufacturing proof.
 - A release pathway from design and migration evidence through parts and sourcing, readiness review, and immutable manufacturing packages.
 
 ## Accuracy and interpretation
 
-The VOL00-0001a render is retained historical integration evidence, not a claim of a current production order. VOL00-01a is an active successor and is not an approved release. VOL00-01c is a repair record pending a corrective superseding release. TSB01-02a is legacy recovery material, not an approved release. Board and model-family references describe an evolving technical record; human review remains the approval gate for manufacturing release.
+The VOL00-0001a photograph is retained historical integration evidence, not a claim of a current production order. VOL00-01a is an active successor and is not an approved release. TSB01-02a is legacy recovery material, not an approved release. Board and model-family references describe an evolving technical record; human review remains the approval gate for manufacturing release.
 
 ## Primary page
 
