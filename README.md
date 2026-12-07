@@ -1,4 +1,4 @@
-# Cartheur manufacturing ambitions
+# Cartheur manufacturing compendium
 
 A dependency-free static site for [manufacturing-innovations.com](https://manufacturing-innovations.com/), the Cartheur manufacturing compendium.
 
@@ -9,16 +9,20 @@ The compendium presents the practices and material record behind Cartheur’s ha
 It covers:
 
 - A controlled, traceable, and repairable approach to hardware manufacturing.
-- The VOL00 and VOL01 board families, test boards, and early artificial-animal model identifiers.
+- A visual board atlas of the VOL00 and VOL01 records, including their distinct baseline, active-successor, repair, and intake states.
+- Exatron GA144 test-system and power-control diagrams retained as legacy test evidence.
 - The pathway from design evidence and approved parts through human review to immutable release packages.
 - The fabrication, assembly, provenance, and decision artefacts that travel with a build.
+- A clearly separate companion-world vision reference, never presented as manufacturing proof.
 
 The content reflects the controlled workflow and board records in the adjacent `manufacturing` repository. It intentionally separates product-vision families from approved manufacturing evidence.
 
 ## Project structure
 
 - `index.html` — page structure and copy.
-- `assets/styles.css` — responsive visual system.
+- `assets/styles.css`, `assets/cartheur-theme.css`, and `assets/compendium.css` — responsive Cartheur-aligned visual system.
+- `assets/vol00-0001a-board.png`, `assets/ga144-test-system.png`, and `assets/ga144-power-control.png` — controlled-hardware visual references used on the page.
+- `assets/companion-vision.png` — product-world reference, explicitly labelled as separate from manufacturing evidence.
 - `assets/site.js` — small progressive enhancement for the footer year.
 - `favicon.svg` — circuit-board-inspired site icon.
 - `robots.txt` and `sitemap.xml` — public-search crawler policy and canonical page discovery.

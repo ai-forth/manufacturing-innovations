@@ -3,138 +3,100 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="The Cartheur manufacturing compendium: controlled hardware releases, board families, and the systems that make them reviewable." />
-    <meta name="theme-color" content="#102522" />
+    <meta name="description" content="Cartheur Manufacturing: a public record of controlled hardware development, board recovery, test systems, and release practice." />
+    <meta name="theme-color" content="#0a0d0b" />
     <link rel="canonical" href="https://manufacturing-innovations.com/" />
     <link rel="describedby" type="text/markdown" href="llms.txt" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="mask-icon" href="favicon.svg" color="#102522" />
-    <title>Cartheur — Manufacturing compendium</title>
+    <title>Cartheur Manufacturing — The record behind a build</title>
     <link rel="stylesheet" href="assets/styles.css" />
     <link rel="stylesheet" href="assets/cartheur-theme.css" />
+    <link rel="stylesheet" href="assets/compendium.css" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="topbar" id="top">
-      <a class="wordmark" href="#top" aria-label="Cartheur manufacturing compendium home">Cartheur <span>Research</span></a>
+      <a class="wordmark" href="#top" aria-label="Cartheur Manufacturing home">Cartheur <span>Research</span></a>
       <nav aria-label="Primary navigation">
-        <a href="#practice">Practice</a>
-        <a href="#families">Board families</a>
-        <a href="#pathway">Release pathway</a>
+        <a href="#record">Record</a><a href="#atlas">Board atlas</a><a href="#test">Test systems</a><a href="#release">Release practice</a>
       </nav>
       <a class="top-contact" href="mailto:sales@cartheur.com?subject=Innovative%20Manufacturing">Contact</a>
     </header>
-
     <main id="main">
-      <section class="hero" aria-labelledby="page-title">
-        <div class="hero-copy">
-          <p class="eyebrow">Cartheur / Manufacturing</p>
-          <h1 id="page-title">Made to be<br /><em>understood.</em></h1>
-          <p class="lede">A compendium of the systems, board families, and release practices behind Cartheur’s hardware work.</p>
-          <a class="text-link" href="#practice">Explore the practice <span aria-hidden="true">↓</span></a>
+      <section class="manufacturing-hero" aria-labelledby="page-title">
+        <div class="hero-noise" aria-hidden="true"></div>
+        <div class="hero-copy-wrap">
+          <p class="eyebrow">Cartheur Research / Manufacturing</p>
+          <h1 id="page-title">The record<br />behind a <em>build.</em></h1>
+          <p class="hero-intro">Cartheur makes the route from a living hardware idea to a reviewable manufacturing record explicit: source, parts, test, decision, and release.</p>
+          <div class="hero-actions"><a class="primary-button" href="#atlas">Explore the board atlas</a><a class="plain-link" href="#release">See the release practice</a></div>
         </div>
-        <div class="signal-field" aria-hidden="true">
-          <img class="signal-art" src="assets/islp-silicon-hero-v2.webp" alt="" />
-          <div class="signal-grid"></div>
-          <div class="board-shape">
-            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
-            <b></b><b></b><b></b><b></b>
-          </div>
-          <p>VOL / 01</p>
-        </div>
+        <figure class="hero-board">
+          <div class="hero-board__grid" aria-hidden="true"></div>
+          <img src="assets/vol00-0001a-board.png" alt="Rendered Volatco VOL00-0001a integration board with its connectors and components." />
+          <figcaption><span>VOL00-0001a</span> Historical integration baseline / preserved evidence</figcaption>
+        </figure>
       </section>
-
-      <section class="section introduction" id="practice" aria-labelledby="practice-title">
-        <div class="section-label">01 / The practice</div>
-        <div class="section-content">
-          <h2 id="practice-title">Hardware deserves a record<br />as durable as the object.</h2>
-          <p class="display-copy">Cartheur’s manufacturing work is organised around a simple conviction: a board should remain legible through design, review, fabrication, assembly, and repair.</p>
-          <div class="principles-grid">
-            <article><span>01</span><h3>Controlled</h3><p>Fabrication and assembly packages are versioned, checksumed, and kept separate from live design work.</p></article>
-            <article><span>02</span><h3>Traceable</h3><p>Approved BOM revisions and source snapshots travel with the evidence needed to make a reviewable decision.</p></article>
-            <article><span>03</span><h3>Repairable</h3><p>Materials, manufacturing history, and technical decisions are retained so a system can have a life beyond its first build.</p></article>
-          </div>
-        </div>
+      <section class="proof-band" aria-label="Manufacturing focus">
+        <div><strong>Source</strong><span>Design evidence stays attributable.</span></div><div><strong>Parts</strong><span>BOM decisions remain reviewable.</span></div><div><strong>Test</strong><span>Fitness is demonstrated in context.</span></div><div><strong>Release</strong><span>Build packages are immutable.</span></div>
       </section>
-
-      <section class="section families" id="families" aria-labelledby="families-title">
-        <div class="section-label">02 / Board families</div>
+      <section class="section record-section" id="record" aria-labelledby="record-title">
+        <div class="section-label">01 / The manufacturing record</div>
         <div class="section-content">
-          <div class="section-heading"><h2 id="families-title">A small, deliberate<br />hardware vocabulary.</h2><p>Each family is recorded as an evolving technical thread—not a claim of readiness beyond the evidence available.</p></div>
-          <div class="family-grid">
-            <article class="family-card vol">
-              <p class="card-kicker">Volatco core</p>
-              <h3>VOL00</h3>
-              <p>The foundational board family: SmartBoard and StackBoard revisions, with shared core devices and controlled BOM documentation.</p>
-              <ul><li>VOL00-01a</li><li>VOL00-01b</li><li>VOL00-01c</li></ul>
-            </article>
-            <article class="family-card power">
-              <p class="card-kicker">Power &amp; connection</p>
-              <h3>VOL01</h3>
-              <p>USB and power-stack work, documented alongside its intended BOM and mechanical component records.</p>
-              <ul><li>VOL01-00a</li><li>USB / power</li></ul>
-            </article>
-            <article class="family-card test">
-              <p class="card-kicker">Testing &amp; recovery</p>
-              <h3>Test boards</h3>
-              <p>Practical devices for understanding the hardware: GA144 test work, minicomputer experiments, and evidence-led sanity runs.</p>
-              <ul><li>TSB01-02a</li><li>CHP00-00a</li><li>VOL00-0001a</li></ul>
-            </article>
-            <article class="family-card creatures">
-              <p class="card-kicker">Artificial animals</p>
-              <h3>DOT · PAV · HEN</h3>
-              <p>Early model-family identifiers that keep product intent distinct from approved manufacturing evidence.</p>
-              <ul><li>DOT00-00a</li><li>LET00-00a</li><li>PAV00-00a · HEN00-00a</li></ul>
-            </article>
+          <p class="eyebrow">Evidence, not aspiration</p><h2 id="record-title">Hardware deserves a history that can be returned to.</h2>
+          <p class="large-copy">A new board is not a release just because files exist. Cartheur keeps the design, source snapshot, approved parts, validation, and human decision legible through the life of the work.</p>
+          <div class="record-principles">
+            <article><span>01</span><h3>Controlled</h3><p>Working design files and immutable manufacturing packages have different roles. A released build is never silently edited.</p></article>
+            <article><span>02</span><h3>Traceable</h3><p>Fabrication files, assembly information, BOM snapshots, provenance, and checksums travel together.</p></article>
+            <article><span>03</span><h3>Recoverable</h3><p>Legacy source and historic runs are preserved as evidence, not relabelled as a current approval.</p></article>
+            <article><span>04</span><h3>Repairable</h3><p>A failed run is a record to learn from: preserve it, isolate the correction, then issue a superseding release.</p></article>
           </div>
         </div>
       </section>
-
-      <section class="section pathway" id="pathway" aria-labelledby="pathway-title">
-        <div class="section-label">03 / Release pathway</div>
+      <section class="section atlas-section" id="atlas" aria-labelledby="atlas-title">
+        <div class="section-label">02 / Board atlas</div>
         <div class="section-content">
-          <h2 id="pathway-title">From a living design<br />to a buildable record.</h2>
-          <p class="intro-copy">The release pathway makes handoffs visible. It is designed to preserve engineering context without treating an unreviewed file as a manufacturing instruction.</p>
-          <ol class="pathway-list">
-            <li><span class="step">01</span><div><h3>Design &amp; migration</h3><p>Native work and legacy transitions are gathered into a reviewable design record.</p></div><span class="tag">Evidence</span></li>
-            <li><span class="step">02</span><div><h3>Parts &amp; sourcing</h3><p>Controlled parts, supplier offers, and approved BOM revisions establish the material basis for a run.</p></div><span class="tag">BOM</span></li>
-            <li><span class="step">03</span><div><h3>Readiness review</h3><p>Validation produces reproducible evidence; human review remains the approval gate.</p></div><span class="tag">Review</span></li>
-            <li><span class="step">04</span><div><h3>Manufacturing release</h3><p>Gerbers, drill and drawing files, centroid data, manifest, and checksums become an immutable package.</p></div><span class="tag">Release</span></li>
+          <p class="eyebrow">What exists, and what it means</p><h2 id="atlas-title">A portfolio with its state<br />left visible.</h2>
+          <p class="section-lede">This is not a product catalogue. Each card distinguishes a proven baseline, an active successor, repair work, legacy recovery, or a development concept.</p>
+          <div class="atlas-grid">
+            <article class="atlas-card atlas-card--feature"><span class="card-code">VOL00-0001a</span><span class="state state--stable">Integration baseline</span><h3>Volatco, proved in a tightly scoped run.</h3><p>A successful historical hardware/software integration sanity run, preserved for traceability. It is not a licence to reorder under the historical identity.</p><small>Record state: intake · historical evidence retained</small></article>
+            <article class="atlas-card"><span class="card-code">VOL00-01a</span><span class="state state--active">Active successor</span><h3>SmartBoard</h3><p>The controlled successor to the VOL00 baseline, now in KiCad migration and release intake.</p><small>Not yet an approved manufacturing release</small></article>
+            <article class="atlas-card atlas-card--repair"><span class="card-code">VOL00-01c</span><span class="state state--repair">Repair</span><h3>StackBoard</h3><p>A failed manufacturing run is retained as evidence while the corrective path is investigated.</p><small>New work must become a traceable superseding release</small></article>
+            <article class="atlas-card"><span class="card-code">VOL01-00a</span><span class="state state--stable">Recorded baseline</span><h3>USB / PowerStack</h3><p>A stable Volatco power and connection direction with intended-BOM documentation held in the manufacturing record.</p><small>Record state: intake</small></article>
+            <article class="atlas-card"><span class="card-code">TSB01-02a</span><span class="state state--recovery">Legacy recovery</span><h3>Exatron Test Socket Board</h3><p>A four-layer GA144 test-socket board with preserved 2011 artwork and recovered editable source awaiting modern validation.</p><small>Not an approved production release</small></article>
+            <article class="atlas-card atlas-card--concept"><span class="card-code">CHP · HEN · DOT</span><span class="state state--concept">Development concepts</span><h3>Computers for embodied companions.</h3><p>New computer and animal-system paths, held at feasibility or concept intake until their engineering evidence exists.</p><small>Vision and intended function are not manufacturing proof</small></article>
+          </div>
+        </div>
+      </section>
+      <section class="section test-section" id="test" aria-labelledby="test-title">
+        <div class="section-label">03 / Test systems</div>
+        <div class="section-content">
+          <div class="test-intro"><div><p class="eyebrow">TSB01-02a / GA144</p><h2 id="test-title">A test board is a system for asking hardware the right question.</h2><p class="section-lede">The Exatron Test Socket Board preserves a GA144 production-test architecture: a socketed unit under test, a dedicated test master, power control, I/O expansion, and a serial route for results.</p></div><div class="test-facts"><p><span>Architecture</span><strong>GA144 production test V106d</strong></p><p><span>Board construction</span><strong>Four copper layers</strong></p><p><span>Current state</span><strong>Legacy artwork and source recovery</strong></p></div></div>
+          <div class="test-visuals"><figure class="diagram-card"><img src="assets/ga144-test-system.png" alt="Block diagram of the GA144 test system, showing the socketed unit under test, test master, I/O expander, serial interface, memory and power control." /><figcaption><span>System diagram</span>The test topology keeps control, power, measurement, and reporting distinct.</figcaption></figure><figure class="power-card"><img src="assets/ga144-power-control.png" alt="Power control and test circuit diagram for the GA144 unit under test." /><figcaption><span>Power control</span>The test master controls the unit-under-test supply and selected voltage rails.</figcaption></figure></div>
+        </div>
+      </section>
+      <section class="section release-section" id="release" aria-labelledby="release-title">
+        <div class="section-label">04 / Release practice</div>
+        <div class="section-content">
+          <p class="eyebrow">How a working design becomes buildable</p><h2 id="release-title">Make the handoffs visible.</h2><p class="section-lede">The manufacturing record does not merge every responsibility into one system. It makes the boundary and evidence at each handoff explicit.</p>
+          <ol class="release-flow">
+            <li><span>01</span><div><h3>Design &amp; migration</h3><p>Native KiCad work or legacy source recovery becomes a reviewable design record.</p></div><small>Source evidence</small></li>
+            <li><span>02</span><div><h3>Parts &amp; sourcing</h3><p>Manufacturer part numbers, alternates, lifecycle information, and BOM choices are controlled before a run.</p></div><small>Approved BOM</small></li>
+            <li><span>03</span><div><h3>Readiness review</h3><p>Validation produces reproducible evidence. A human reviewer remains the approval gate.</p></div><small>Decision record</small></li>
+            <li><span>04</span><div><h3>Manufacturing intent</h3><p>A reviewed quantity, process route, and partner handoff are planned without turning the plan into an automatic order.</p></div><small>Run intent</small></li>
+            <li><span>05</span><div><h3>Immutable release</h3><p>Gerbers, drill and drawing files, BOM snapshot, centroid data, manifest, and checksums are preserved together.</p></div><small>Build package</small></li>
           </ol>
+          <div class="release-inventory"><p class="eyebrow">A release contains</p><div><span>Fabrication</span><span>Assembly</span><span>Provenance</span><span>Approval</span></div><p>Gerbers · drill files · drawings · board profile &nbsp; / &nbsp; BOM snapshot · centroid data &nbsp; / &nbsp; source reference · checksums &nbsp; / &nbsp; validation and review record</p></div>
         </div>
       </section>
-
-      <section class="section artefacts" aria-labelledby="artefacts-title">
-        <div class="section-label">04 / The release record</div>
-        <div class="section-content">
-          <div class="record-panel">
-            <div>
-              <p class="eyebrow">What travels with a build</p>
-              <h2 id="artefacts-title">Enough context<br />to return to the work.</h2>
-            </div>
-            <ul class="record-list">
-              <li><span>01</span><strong>Fabrication files</strong><small>Gerbers, drill files, drawings, board profile</small></li>
-              <li><span>02</span><strong>Assembly data</strong><small>BOM snapshot and centroid data</small></li>
-              <li><span>03</span><strong>Release manifest</strong><small>Revision, provenance, checksums</small></li>
-              <li><span>04</span><strong>Decision evidence</strong><small>Validated process and review record</small></li>
-            </ul>
-          </div>
-        </div>
+      <section class="companion-section" aria-labelledby="companion-title">
+        <div class="companion-copy"><p class="eyebrow">05 / Product vision</p><h2 id="companion-title">The hardware is ultimately for something held close to life.</h2><p>The DOT and Henry directions explore embodied companions with local interaction, serviceable hardware, and clear physical boundaries. The manufacturing work makes a careful path toward that future possible.</p><p class="vision-note"><strong>Vision reference only.</strong> This artwork communicates a product world; it is not an engineering drawing, manufacturing specification, or evidence of release readiness.</p><a class="plain-link" href="mailto:sales@cartheur.com?subject=Innovative%20Manufacturing">Discuss a manufacturing question</a></div>
+        <figure><img src="assets/companion-vision.png" alt="Concept artwork of textile-like artificial animal companions in a warm interior." /><figcaption>Cartheur companion-world reference / separate from controlled manufacturing evidence</figcaption></figure>
       </section>
-
-      <section class="contact" id="contact" aria-labelledby="contact-title">
-        <p class="eyebrow">05 / In conversation</p>
-        <h2 id="contact-title">A question worth<br /><em>making carefully?</em></h2>
-        <p>Cartheur’s manufacturing practice is a place for responsible technical collaboration, from evolving designs to reviewable build records.</p>
-        <a class="contact-link" href="mailto:sales@cartheur.com?subject=Innovative%20Manufacturing">sales@cartheur.com</a>
-      </section>
+      <section class="contact contact--expanded" id="contact" aria-labelledby="contact-title"><p class="eyebrow">06 / In conversation</p><h2 id="contact-title">Bring the constraint<br />that defines the <em>build.</em></h2><p>Cartheur works from the real conditions: source recovery, service access, component evidence, test strategy, and the route to a reviewable release.</p><a class="contact-link" href="mailto:sales@cartheur.com?subject=Innovative%20Manufacturing">sales@cartheur.com</a></section>
     </main>
-
-    <footer>
-      <span>Cartheur</span>
-      <span>Manufacturing compendium</span>
-      <span>© <span id="year"></span></span>
-    </footer>
+    <footer><span>Cartheur Research</span><span>Manufacturing compendium</span><span>© <span id="year"></span></span></footer>
     <script src="assets/site.js"></script>
   </body>
 </html>
