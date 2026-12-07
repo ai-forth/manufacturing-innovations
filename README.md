@@ -14,7 +14,7 @@ The content reflects the controlled manufacturing workflow and board records in 
 
 ## Deployment
 
-The deployment mirrors the existing Animamea static-site pattern: Nginx serves only from the loopback interface, while the existing token-managed Cloudflare Tunnel exposes the domain. The updater polls GitHub `main` every 15 minutes, archives the exact fetched commit into an immutable release directory, and atomically switches the `current` symlink.
+The deployment mirrors the existing Animamea static-site pattern: Nginx serves only from the loopback interface, while the existing token-managed Cloudflare Tunnel exposes the domain. The updater polls GitHub `main` every 15 minutes, archives the exact fetched commit into a world-readable immutable release directory, and atomically switches the `current` symlink.
 
 On the deployment host, run the following once from this checkout:
 

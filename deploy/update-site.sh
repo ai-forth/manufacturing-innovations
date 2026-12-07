@@ -16,6 +16,7 @@ if [ ! -d "$release_dir" ]; then
   temporary_dir=$(mktemp -d "$state_dir/releases/.new.XXXXXX")
   git --git-dir="$repository_dir" archive "$commit" | tar -x -C "$temporary_dir"
   test -s "$temporary_dir/index.html"
+  chmod -R a+rX "$temporary_dir"
   mv "$temporary_dir" "$release_dir"
 fi
 
