@@ -1,0 +1,9 @@
+[Unit]
+Description=Publish manufacturing-innovations.com from GitHub main
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=manufacturing-innovations-deploy
+StateDirectory=manufacturing-innovations
+ExecStart=/usr/local/lib/manufacturing-innovations/update-site.sh
