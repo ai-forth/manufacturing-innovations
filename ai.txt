@@ -1,0 +1,9 @@
+Cartheur Manufacturing Compendium
+https://manufacturing-innovations.com/
+
+Current public state: an editorial account of Cartheur's controlled, traceable, and repairable hardware manufacturing practice.
+
+The site covers board families, test-board work, release records, BOM and source-snapshot traceability, human readiness review, and immutable manufacturing packages. It is not a live manufacturing console, ordering system, or statement that every named board is ready for manufacture.
+
+Canonical AI-readable description: https://manufacturing-innovations.com/llms.txt
+Contact: sales@cartheur.com (subject: Innovative Manufacturing)

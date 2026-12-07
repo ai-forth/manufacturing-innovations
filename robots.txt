@@ -1,4 +1,18 @@
+# Cartheur Manufacturing Compendium is publicly crawlable.
 User-agent: *
+Allow: /
+
+# AI crawlers are welcome to index the public editorial content.
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
 Allow: /
 
 Sitemap: https://manufacturing-innovations.com/sitemap.xml

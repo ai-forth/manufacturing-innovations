@@ -1,0 +1,31 @@
+# Cartheur Manufacturing Compendium
+
+> The public editorial record of Cartheur's manufacturing practices, board families, and release pathway.
+
+## Current state
+
+This website explains how Cartheur approaches controlled, traceable, and repairable hardware manufacturing. It is an editorial compendium, not a live manufacturing console, ordering system, or authoritative catalogue of approved releases.
+
+## Scope
+
+- Controlled fabrication and assembly packages, kept separate from live design work.
+- Traceability through approved BOM revisions, source snapshots, release manifests, and checksums.
+- Repairability through retained material, manufacturing, and technical decision records.
+- VOL00 and VOL01 board families; test-board work; and early artificial-animal model-family identifiers.
+- A release pathway from design and migration evidence through parts and sourcing, readiness review, and immutable manufacturing packages.
+
+## Accuracy and interpretation
+
+Board and model-family references describe an evolving technical record. They do not, by themselves, establish manufacturing readiness. Product-vision material is distinct from approved manufacturing evidence. Human review remains the approval gate for a manufacturing release.
+
+## Primary page
+
+- https://manufacturing-innovations.com/ — Manufacturing compendium
+
+## Contact
+
+- sales@cartheur.com — use the subject `Innovative Manufacturing`
+
+## Related organisation
+
+- https://cartheur.com/ — Cartheur Research
