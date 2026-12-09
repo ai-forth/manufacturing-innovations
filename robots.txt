@@ -2,7 +2,7 @@
 User-agent: *
 Allow: /
 
-# AI crawlers are welcome to index the public editorial content.
+# AI crawlers are welcome to index the public editorial content. Machine-readable summaries are available at /ai.txt and /llms.txt.
 User-agent: GPTBot
 Allow: /
 

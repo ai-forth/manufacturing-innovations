@@ -11,15 +11,15 @@ This website explains how Cartheur approaches controlled, traceable, and service
 - Controlled fabrication and assembly packages, kept separate from live design work.
 - Traceability through approved BOM revisions, source snapshots, release manifests, and checksums.
 - Serviceability through retained material, manufacturing, and technical decision records.
-- A visual board atlas: the VOL00-0001a historical integration baseline; the VOL00-01a active successor; and the VOL01-00a PowerStack baseline.
+- A visual board atlas: the VOL00-0001a historical integration and mass-production-readiness baseline; the VOL00-01a active successor; the VOL00-01b release candidate in development; and the VOL01-00a PowerStack baseline.
 - The Exatron GA144 test-system and power-control diagrams, retained as legacy test-board evidence.
 - Early artificial-animal model-family identifiers and product-world artwork, explicitly presented as vision rather than manufacturing proof.
-- A clearly labelled 2027 fox concept-manufacturing pathway: a repair-oriented, pilot-first approach to soft goods, modular electronics, traceability, and controlled release. This is planning material, not a released product specification or manufacturing approval.
+- A clearly labelled 2027 fox companion concept-manufacturing pathway: a repair-oriented, pilot-first approach to soft goods, modular electronics, traceability, and controlled release. Its AI-safety ambition is bounded power, inspectable behaviour, and reliable human interruption. This is planning material, not a released product specification or manufacturing approval.
 - A release pathway from design and migration evidence through parts and sourcing, readiness review, and immutable manufacturing packages.
 
 ## Accuracy and interpretation
 
-The VOL00-0001a photograph is retained historical integration evidence, not a claim of a current production order. VOL00-01a is an active successor and is not an approved release. TSB01-02a is legacy recovery material, not an approved release. Board and model-family references describe an evolving technical record; human review remains the approval gate for manufacturing release.
+The VOL00-0001a photograph is retained historical integration and mass-production-readiness evidence, not a claim of a current production order. VOL00-01a is an active successor; VOL00-01b is a release candidate in development; neither is an approved release. TSB01-02a is legacy recovery material, not an approved release. Board and model-family references describe an evolving technical record; human review remains the approval gate for manufacturing release.
 
 ## Primary page
 

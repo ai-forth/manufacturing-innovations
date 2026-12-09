@@ -1,8 +1,8 @@
 .fox-section{background:linear-gradient(135deg,#17110d,#273022);border-top:1px solid var(--line)}
 .fox-section h2{max-width:980px}
-.fox-product{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(230px,.72fr);align-items:end;gap:2.5rem;margin:3rem 0 0;padding:1.5rem;border:1px solid var(--line);background:radial-gradient(circle at 22% 30%,rgba(215,169,105,.17),transparent 42%),rgba(9,13,10,.53)}
+.fox-product{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(230px,.72fr);align-items:center;gap:2.5rem;margin:3rem 0 0;padding:1.5rem;border:1px solid var(--line);background:radial-gradient(circle at 22% 30%,rgba(215,169,105,.17),transparent 42%),rgba(9,13,10,.53)}
 .fox-product img{display:block;width:min(100%,520px);justify-self:center;max-height:590px;object-fit:contain;filter:drop-shadow(0 20px 20px rgba(0,0,0,.24))}
-.fox-product figcaption{padding:1.2rem 0;color:#d7d0c0;font-size:.88rem;line-height:1.55;border-top:1px solid var(--line)}
+.fox-product figcaption{align-self:center;padding:1.2rem 0;color:#d7d0c0;font-size:.88rem;line-height:1.55;border-top:1px solid var(--line)}
 .fox-product figcaption span{display:block;margin-bottom:.5rem;color:#d7a969;font:.65rem var(--mono);letter-spacing:.09em;text-transform:uppercase}
 .fox-principles{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;margin-top:3rem;border:1px solid var(--line);background:var(--line)}
 .fox-principles article{min-height:255px;padding:1.5rem;background:rgba(9,13,10,.64)}
