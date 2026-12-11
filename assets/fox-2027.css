@@ -4,6 +4,7 @@
 .fox-product img{display:block;width:min(100%,520px);justify-self:center;max-height:590px;object-fit:contain;filter:drop-shadow(0 20px 20px rgba(0,0,0,.24))}
 .fox-product figcaption{align-self:center;padding:1.2rem 0;color:#d7d0c0;font-size:.88rem;line-height:1.55;border-top:1px solid var(--line)}
 .fox-product figcaption span{display:block;margin-bottom:.5rem;color:#d7a969;font:.65rem var(--mono);letter-spacing:.09em;text-transform:uppercase}
+.fox-holistic-vision{margin:3rem 0 0;border:1px solid var(--line);background:#101813}.fox-holistic-vision__image{position:relative;overflow:hidden;background:#1a271e}.fox-holistic-vision__image:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(135deg,rgba(8,15,10,.28),rgba(22,51,38,.22));mix-blend-mode:multiply}.fox-holistic-vision img{display:block;width:100%;height:auto;filter:saturate(.76) contrast(1.03) brightness(.88)}.fox-holistic-vision figcaption{padding:1.2rem 1.5rem 1.35rem;color:#c7d0c5;font-size:.85rem;line-height:1.55;border-top:1px solid var(--line)}.fox-holistic-vision figcaption span{display:block;margin-bottom:.45rem;color:var(--acid);font:500 .68rem var(--mono);letter-spacing:.08em;text-transform:uppercase}
 .fox-principles{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;margin-top:3rem;border:1px solid var(--line);background:var(--line)}
 .fox-principles article{min-height:255px;padding:1.5rem;background:rgba(9,13,10,.64)}
 .fox-principles span{color:#d7a969;font:.68rem var(--mono);letter-spacing:.08em}
