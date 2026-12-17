@@ -1,0 +1,7 @@
+.atlas-marker{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:.45rem;width:100%;max-width:290px;height:68px;margin:1.7rem 0 .2rem;padding:.55rem;border:1px solid var(--line);background:linear-gradient(90deg,rgba(181,250,91,.08),transparent)}
+.atlas-marker:before,.atlas-marker:after{content:"";position:absolute;background:var(--line)}
+.atlas-marker:before{top:50%;right:0;left:0;height:1px}.atlas-marker:after{top:0;bottom:0;left:50%;width:1px}
+.atlas-marker i{position:relative;z-index:1;display:block;border:1px solid currentColor;background:#101813}.atlas-marker i:nth-child(1){color:var(--mint)}.atlas-marker i:nth-child(2){color:var(--acid)}.atlas-marker i:nth-child(3){color:#d7a969}
+.atlas-marker b{position:absolute;z-index:2;right:.7rem;bottom:.4rem;color:#dfead7;font:700 1.65rem/1 var(--mono);letter-spacing:-.12em}
+.atlas-marker--successor{background:linear-gradient(135deg,rgba(181,250,91,.17),transparent 65%)}.atlas-marker--successor i:nth-child(2){background:var(--acid)}
+.atlas-marker--power{background:linear-gradient(90deg,rgba(112,215,176,.17),transparent)}.atlas-marker--power i:nth-child(1),.atlas-marker--power i:nth-child(3){background:var(--mint)}
